@@ -63,7 +63,7 @@
             <td>8</td>
             <td>What is the budget?</td>
             <td>2000 rupees</td>
-            <td>Constraint</td>
+            <td>Objective</td>
         </tr>
         <tr>
             <td>9</td>
@@ -75,7 +75,7 @@
             <td>10</td>
             <td>What are the other expected features ?</td>
             <td>The other expected features are bpm and oxygen level detection</td>
-            <td>Constraint</td>
+            <td>Function</td>
         </tr>
         <tr>
             <td>11</td>
@@ -87,7 +87,7 @@
             <td>12</td>
             <td>How many patients can use the machine at once?</td>
             <td>Only one patient can use to make it hygenic</td>
-            <td>Objective</td>
+            <td>Constraint</td>
         </tr>
         <tr>
             <td>13</td>
@@ -97,22 +97,9 @@
         </tr>
         <tr>
             <td>14</td>
-            <td>Is it user friendly?</td>
-            <td>Yes</td>
-            <td>Objective</td>
-        </tr>
-        <tr>
-            <td>15</td>
-            <td>Does it lift the medicine box?</td>
-            <td>yes</td>
+            <td>Does it indicates when the process is completed?</td>
+            <td>Yes it shows process completion signal</td>
             <td>Function</td>
-        </tr>
-        <tr>
-            <td>16</td>
-            <td>Does it have a arm movement?</td>
-            <td>Yes</td>
-            <td>Function</td>
-        </tr>
     </table>
 </body>
 </html>
