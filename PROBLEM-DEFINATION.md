@@ -103,4 +103,120 @@
     </table>
 </body>
 </html>
+*1.4 BASIC SURVEY AND REQUIRMENTS*
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>Sl.No</th>
+            <th>Observation from Surveys</th>
+            <th>Requirements</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Weight of the machine</td>
+            <td>It should be easy to carry and transportable</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>No of operations</td>
+            <td>The machine should work fine for at least 8 to 10 attempts</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Cost</td>
+            <td>Machine should be built with minimum budget</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Materials to be used</td>
+            <td>Materials used to build, must be non toxic and light weight</td>
+        </tr>
+    </table>
+</body>
+</html>
+*1.5 Identifying Client's Objectives*
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>SL. No.</th>
+            <th>OBJECTIVE</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Machine should be portable</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Machine should be hygienic</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>The quality of prototype should be good</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>The machine should be semiautomatic</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>It should be user friendly</td>
+        </tr>
+    </table>
+</body>
+</html>
+*PROBLEM DEFINATION 1.1* 
+We are designing a VENTILATOR which should be semi-automatic,asthetically pleasing,portable, can be used by all age groups ,it should have user friendly features and provide ventilation to the patients in the most hygenic way possible.
 
+** 1.6 IDENTIFIYING CONSTRAINT**
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>SL. No.</th>
+            <th>Constraint</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>2 x 2ft should be the size of the machine</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Weight of the prototype should be 2-2.5 kgs.</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>The cost should be around 4000 Rs.</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>The machine should produce 50db max</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>The machine should be durable for 6-7 uses</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Only one patient can use to make it hygenic</td>
+        </tr>
+       
+    </table>
+</body>
+</html
