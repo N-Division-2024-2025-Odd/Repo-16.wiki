@@ -176,7 +176,7 @@
     </table>
 </body>
 </html>
-*PROBLEM DEFINATION 1.1* 
+**PROBLEM DEFINATION 1.1**
 We are designing a VENTILATOR which should be semi-automatic,asthetically pleasing,portable, can be used by all age groups ,it should have user friendly features and provide ventilation to the patients in the most hygenic way possible.
 
 ** 1.6 IDENTIFIYING CONSTRAINT**
@@ -220,3 +220,40 @@ We are designing a VENTILATOR which should be semi-automatic,asthetically pleasi
     </table>
 </body>
 </html
+**PROBLEM DEFINITION VERSION 1.2**
+We are designing a VENTILATOR which should be semi-automatic,asthetically pleasing,can be used by all age groups,it should have user friendly features and provide ventilation to the patients in the most hygenic way possible, should not  exceed the weight limit of 4.5kgs,should not exceed noise limit of 50 db, it should have size upto 1.5ft*1.5ft , it should not cost more than 4000 rupees ,it should work and be durable for 6-7 uses atleast and only one patient can use our machine at a time in order to maintain hygiene.
+*1.7 ESTABLISH FUNCTION*
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>SL. No.</th>
+            <th>FUNCTION</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Compress the Ambu Bag.</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sense the BPM.</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>To make arm movement</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Process completion alarm</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+**PROBLEM DEFINITION VERSION1.3:**
+design a AMBU BAG which should be semi-automatic, astheticaly pleasing , can be used by all age groups it should have user friendly features and provide ventilation to the patients in the most hygienic way possible should not exceed the weight limit of 4.5kgs,should not exceed noise limit of 50 db ,should have size size up to 1.5ft*1.5ft , it should not cost more than 4000 rupees ,it should work and be durable for 6-7 uses at least and only one patient can use our machine at a time in  order to maintain hygiene, it has additional helpful features for patients like   bpm and oxygen level detection and most importanataly it provides optimum amount of ventilation for the patient to be alright, and it shows process completion indication.
