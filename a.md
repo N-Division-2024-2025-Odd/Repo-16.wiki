@@ -1,73 +1,149 @@
-***2.1 Establishing Functions***
+``<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    TEAM INFORMATION
+    (MEMBER 1)
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>IMAGE</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <td>Name </td>
+            <td>srujan nadig</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>Hubballi</td>
+        </tr>
+        <tr>
+            <td> Email ID</td>
+            <td>01fe24bec094@kletech.ac.in</td>
+        </tr>
+        
+       
+        
+    </table>
+</body>
+</html>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    Establishing Functions
+    TEAM INFORMATION
+    (MEMBER 2)
 </head>
 <body>
     <table border="1">
         <tr>
-            <th>SL. No.</th>
-            <th>FUNCTION</th>
+            <th>IMAGE</th>
+            <th> </th>
         </tr>
         <tr>
-            <td>1</td>
-            <td></td>
+            <td>Name </td>
+            <td>manya acharya</td>
         </tr>
         <tr>
-            <td>2</td>
-            <td></td>
+            <td>Address</td>
+            <td>Hubballi</td>
         </tr>
         <tr>
-            <td>3</td>
-            <td</td>
-        </tr>
-        <tr>
-            <td>4</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>5</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>6</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>7</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>8</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>9</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>10</td>
-            <td></td>
+            <td> Email ID</td>
+            <td>01fe24bec271@kletech.ac.in</td>
+        
+        
+   
         </tr>
     </table>
-</body> 
+</body>
 </html>
 
-***2.2FUNCTION TREE***
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    TEAM INFORMATION
+    (MEMBER 3)
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>IMAGE</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <td>Name </td>
+            <td>krishna rawal</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>hubbali</td>
+        </tr>
+        <tr>
+            <td> Email ID</td>
+            <td>01fe24bec106@kletech.ac.in</td>
+        </tr>
+        
+        
+        <tr>
+            <td>LinkedIn</td>
+            <td>NA</td>
+        </tr>
+    </table>
+</body>
+</html>
 
-![Image](https://github.com/user-attachments/assets/9c63599d-1c5b-4193-9a8c-f5d0acc99b81)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    TEAM INFORMATION
+    (MEMBER 4)
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>IMAGE</th>
+            <th> </th>
+        </tr>
+        <tr>
+            <td>Name </td>
+            <td>tanu dollegoudre</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>hubli</td>
+        </tr>
+        <tr>
+            <td> Email ID</td>
+            <td>01fe24bec261@kletech.ac.in</td>
+        </tr>
+        
+       
+        <tr>
+            <td>LinkedIn</td>
+            <td>NA</td>
+        </tr>
+    </table>
+</body>
+</html>
 
-***2.3FUNCTIONAL CLUSTERING***
-
-![Image](https://github.com/user-attachments/assets/8a52b286-e802-461f-8168-3861ed3dfe2e)
-
-***2.4SUB SYSTEM IDENTIFIED***
-
-![Image](https://github.com/user-attachments/assets/25bba069-102a-4a86-985c-46d4ee245d45)
-
-***2.5ESTABLISHING MEANS- MORPHOLOGICAL CHART***
-
-![Image](https://github.com/user-attachments/assets/a2fdded7-c7ad-4d09-a516-4730366be73d)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    TEAM INFORMATION
+    (MEMBER 5)
+</head>
+<body>
+   
+    </table>``
